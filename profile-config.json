@@ -1,7 +1,6 @@
 {
   "personal": {
     "name": "Li Hernandez",
-    "alsoKnownAs": "Consult Li (formerly DWBI Erudite)",
     "title": "Data Engineer & Platform Architect",
     "location": "Remote, US-based",
     "email": "contact@data-li.com",
@@ -193,7 +192,7 @@
     {
       "id": 4,
       "title": "Principal Consultant",
-      "company": "Consult Li / DWBI Erudite",
+      "company": "Consult Li",
       "clientsServed": "Various Clients",
       "type": "Consulting",
       "keyAccomplishments": [
